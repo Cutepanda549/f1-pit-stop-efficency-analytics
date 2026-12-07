@@ -1,5 +1,6 @@
 # F1 Pit Stop Efficiency & Track Position Impact Package
-# Desc: provides data ingestion of FastF1 & pit-lane delta analytics
+# Desc: provides data ingestion (FastF1) and pit-lane delta analytics
+
 
 __version__ = "1.0.0"
 __author__ = "Subrina Seerattan"
@@ -15,6 +16,7 @@ from .analyze_pits import (
     prepare_lap_times,
     get_driver_baselines,
     analyze_pit_stops,
+    generate_pit_charts,
 )
 
 __all__ = [
@@ -25,4 +27,5 @@ __all__ = [
     "prepare_lap_times",
     "get_driver_baselines",
     "analyze_pit_stops",
+    "generate_pit_charts",
 ]
