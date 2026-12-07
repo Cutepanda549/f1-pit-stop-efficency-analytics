@@ -15,7 +15,7 @@ def load_race_laps(year: int, grand_prix: str) -> pd.DataFrame:
     return session.laps
 
 #Filters race laps to isolate green-flag pit-in and pit-out laps
-def filter_green_flag_pits(laps: pd.DataFrame) -> pd.DataFrame
+def filter_green_flag_pits(laps: pd.DataFrame) -> pd.DataFrame:
     is_pit_lap = laps["PitInTime"].notna() | laps["PitOutTime"],notna()
     is_green_flag = laps["TrackStatus"] == "1"
 
