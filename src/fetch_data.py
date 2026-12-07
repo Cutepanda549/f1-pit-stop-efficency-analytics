@@ -21,3 +21,9 @@ def filter_green_flag_pits(laps: pd.DataFrame) -> pd.DataFrame
 
     green_pit_laps = laps[is_pit_laps & is_green_flag].copy()
     return green_pit_laps
+
+#Saves the filtered pit stop DataFrame to a CSV file inside the data/ folder
+def save_pit_data(df: pd.DataFrame, filename: str = "pit_stops_2026.csv") -> None:
+    filepath = os.path.join("data", filename)
+    df.to_csv(filename, index = False)
+    print("Saved pit-stop rows")
