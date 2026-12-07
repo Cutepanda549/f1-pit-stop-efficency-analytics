@@ -10,7 +10,7 @@ from src import (
 
 
 def main():
-    print("=== F1 Pit Stop Efficiency & Track Position Analyzer (2026) ===")
+    print("=== F1 Pit Stop Efficiency & Track Position Analyzer (2026 Bahrain Grand Prix) ===")
     setup_directories()
 
     gp_name = input("Enter a 2026 Grand Prix name (or press Enter for Bahrain): ").strip()
