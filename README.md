@@ -7,3 +7,21 @@ In modern Formula 1, on-track overtaking is heavily constrained by dirty air and
 
 ## Results & Key Findings - 2026 Bahrain Grand Prix
 Analyzing 27 valid green-flag pit stops across all 11 constructors at the 2026 Bahrain Grand Prix revealed clear differences between pit-lane speed, stop consistency, and immediate track-position impact:
+
+## Constructor Pit Stop Summary (Bahrain 2026)
+| Constructor | Green-Flag Stops | Median Pit Loss (s) | Pit Loss Std Dev (s)| Avg Net Position Delta (+/- 2 Laps) |
+| --- | --- | --- | --- | --- |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
