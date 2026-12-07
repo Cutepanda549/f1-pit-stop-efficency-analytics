@@ -11,17 +11,15 @@ Analyzing 27 valid green-flag pit stops across all 11 constructors at the 2026 B
 ## Constructor Pit Stop Summary (Bahrain 2026)
 | Constructor | Green-Flag Stops | Median Pit Loss (s) | Pit Loss Std Dev (s)| Avg Net Position Delta (+/- 2 Laps) |
 | --- | --- | --- | --- | --- |
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
+| **McLaren** | 2 | 24.28 | 1.28 | -1.50 |
+| **Aston Martin** | 2 | 24.83 | 1.03 | -1.50 |
+| **Racing Bulls** | 2 | 26.18 | 1.38 | -2.50 |
+| **Alpine** | 2 | 26.34 | 0.59 | -4.00 |
+| **Mercedes** | 3 | 26.61 | 1.66 | 0.00 |
+| **Williams** | 2 | 27.19 | 1.50 | -5.00 |
+| **Haas F1 Team** | 4 | 27.42 | 6.97 | -3.00 |
+| **Ferrari** | 3 | 27.63 | 37.02 | -6.00 |
+| **Red Bull Racing** | 2 | 28.09 | 0.74 | -0.50 |
+| **Cadillac** | 3 | 28.47 | 1.95 | -2.33 |
+| **Audi** | 2 | 38.20 | 18.55 | -4.00 |
+
