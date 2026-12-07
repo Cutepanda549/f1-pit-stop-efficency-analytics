@@ -32,7 +32,6 @@ Analyzing 27 valid green-flag pit stops across all 11 constructors at the 2026 B
 ### Visualizations 
 ![Constructor Time Loss Distribution](images/pit_loss_boxplot.png)
 ![Pit Loss vs. Net Track Position Delta](images/position_delta_scatter.png)
-----
 
 ## Future Work 
 **<ins>Multi-Race Season Aggregation</ins>:** Expand the single-race CLI workflow to analyze all 2026 Grands Prix by normalizing pit-lane time loss against circuit-specific pit-lane length and speed limits, enabling accurate cross-track constructor comparisons.<br>
