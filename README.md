@@ -34,5 +34,5 @@ Analyzing 27 valid green-flag pit stops across all 11 constructors at the 2026 B
 ![Pit Loss vs. Net Track Position Delta](images/position_delta_scatter.png)
 
 ## Future Work 
-- **<ins>Multi-Race Season Aggregation</ins>:** Expand the single-race CLI workflow to analyze all 2026 Grands Prix by normalizing pit-lane time loss against circuit-specific pit-lane length and speed limits, enabling accurate cross-track constructor comparisons.<br>
+- **<ins>Multi-Race Season Aggregation</ins>:** Expand the single-race Command-Line Interface (CLI) workflow to analyze all 2026 Grands Prix by normalizing pit-lane time loss against circuit-specific pit-lane length and speed limits, enabling accurate cross-track constructor comparisons.<br>
 - **<ins>Safety Car & Virtual Safety Car Pit Stop Modeling</ins>:** Separate neutralizations (Virtual Safety Car & full Safety Car laps) from green-flag baselines rather than filtering them out, quantifying how much pit-lane time loss shrinks during caution periods.
