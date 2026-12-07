@@ -27,7 +27,7 @@ Analyzing 27 valid green-flag pit stops across all 11 constructors at the 2026 B
 **<ins>Pit-Stop Frequency Distribution</ins>:** *Haas F1 Team* recorded the highest number of green-flag pit stops (**4**). Three constructors logged **3 stops** (*Alpine*, *Ferrari*, and *Cadillac*), while the remaining seven constructors logged **2 stops** (*McLaren*, *Aston Martin*, *Racing Bulls*, *Mercedes*, *Williams*, *Red Bull Racing*, and *Audi*).<br>
 **<ins>Fastest Median Pit-Lane Execution</ins>:** *McLaren* (`24.28s`) and *Aston Martin* (`24.83s`) achieved the lowest median total pit-lane time loss, outperforming the field median by nearly 2.5 to 3 seconds per stop.<br>
 **<ins>Outlier Pit Loss & Variance</ins>:** Although *Audi* only completed 2 green-flag stops, they recorded the highest median pit-lane loss (`38.20s`). At the same time, *Ferrari* had the largest pit-loss standard deviation (`37.02s`), suggesting a major slow stop or pit-lane delay skewed consistency.<br>
-**<ins>Track Position Preservation</ins>:** **Mercedes** (`0.00`) and *Red Bull Racing* (`-0.50`) best preserved track position within the +/- 2-lap window around their stops, whereas *Ferrari* experienced the steepest average net position drop (`-6.00` places).<br>
+**<ins>Track Position Preservation</ins>:** *Mercedes* (`0.00`) and *Red Bull Racing* (`-0.50`) best preserved track position within the +/- 2-lap window around their stops, whereas *Ferrari* experienced the steepest average net position drop (`-6.00` places).<br>
 
 ### Visualizations 
 
