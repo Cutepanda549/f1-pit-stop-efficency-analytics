@@ -24,10 +24,10 @@ Analyzing 27 valid green-flag pit stops across all 11 constructors at the 2026 B
 | **Audi** | 2 | 38.20 | 18.55 | -4.00 |
 
 ### Key Takeaways
-**Pit-Stop Frequency Distribution:** **Haas F1 Team** recorded the highest number of green-flag pit stops (**4**). Three constructors logged **3 stops** (**Alpine**, **Ferrari**, and **Cadillac**), while the remaining seven constructors logged **2 stops** (**McLaren**, **Aston Martin**, **Racing Bulls**, **Mercedes**, **Williams**, **Red Bull Racing**, and **Audi**).
-**Fastest Median Pit-Lane Execution:** **McLaren** (`24.28s`) and **Aston Martin** (`24.83s`) achieved the lowest median total pit-lane time loss, outperforming the field median by nearly 2.5 to 3 seconds per stop.
-**Outlier Pit Loss & Variance:** Although **Audi** only completed 2 green-flag stops, they recorded the highest median pit-lane loss (**38.20s**), while **Ferrari** exhibited the largest pit-loss standard deviation (**37.02s**), pointing to a major slow stop or pit-lane delay skewing consistency.
-**Track Position Preservation:** **Mercedes** (`0.00`) and **Red Bull Racing** (`-0.50`) best preserved track position within the +/- 2-lap window around their stops, whereas **Ferrari** experienced the steepest average net position drop (**-6.00** places).
+**Pit-Stop Frequency Distribution:** **Haas F1 Team** recorded the highest number of green-flag pit stops (**4**). Three constructors logged **3 stops** (**Alpine**, **Ferrari**, and **Cadillac**), while the remaining seven constructors logged **2 stops** (**McLaren**, **Aston Martin**, **Racing Bulls**, **Mercedes**, **Williams**, **Red Bull Racing**, and **Audi**).\
+**Fastest Median Pit-Lane Execution:** **McLaren** (`24.28s`) and **Aston Martin** (`24.83s`) achieved the lowest median total pit-lane time loss, outperforming the field median by nearly 2.5 to 3 seconds per stop.\
+**Outlier Pit Loss & Variance:** Although **Audi** only completed 2 green-flag stops, they recorded the highest median pit-lane loss (**38.20s**), while **Ferrari** exhibited the largest pit-loss standard deviation (**37.02s**), pointing to a major slow stop or pit-lane delay skewing consistency.\
+**Track Position Preservation:** **Mercedes** (`0.00`) and **Red Bull Racing** (`-0.50`) best preserved track position within the +/- 2-lap window around their stops, whereas **Ferrari** experienced the steepest average net position drop (**-6.00** places).\
 
 ### Visualizations 
 
