@@ -1,7 +1,6 @@
 # F1 Pit Stop Efficiency & Track Position Impact Package
 # Desc: provides data ingestion (FastF1) and pit-lane delta analytics
 
-
 __version__ = "1.0.0"
 __author__ = "Subrina Seerattan"
 
