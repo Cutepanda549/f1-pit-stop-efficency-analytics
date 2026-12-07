@@ -66,3 +66,33 @@ def analyze_pit_stops(df: pd.DataFrame, baselines: pd.Series) -> pd.DataFrame:
 
     return pd.DataFrame(pit_records)
 
+# Generates & saves charts (Box plot + Scatter plot) 
+def generate_pit_charts(pit_df: pd.DataFrame, output_dir: str = "images") -> None:
+    if pit_df.empty:
+        print("No valid green-flag pit stops found to plot.")
+        return
+
+    os.makedirs(output_dir, exist_ok=True)
+
+    # Box plot -> Constructor pit-lane time loss
+    team_order = pit_df.groupby("Team")["TotalPitLoss"].median().sort_values().index
+
+    plt.figure(figsize=(10, 6))
+    sns.boxplot(data=pit_df, x="TotalPitLoss", y="Team", order=team_order)
+    plt.title("Constructor Green-Flag Pit-Lane Time Loss")
+    plt.xlabel("Total Pit-Lane Time Loss (seconds)")
+    plt.ylabel("Constructor")
+    plt.savefig(os.path.join(output_dir, "pit_loss_boxplot.png"), bbox_inches="tight")
+    plt.close()
+
+    # Scatter plot -> Pit loss vs. net track position gained/lost
+    plt.figure(figsize=(9, 6))
+    sns.regplot(data=pit_df, x="TotalPitLoss", y="NetPositionDelta")
+    plt.axhline(0, color="gray", linestyle="--")
+    plt.title("Total Pit-Lane Loss vs. Net Track Position Delta")
+    plt.xlabel("Total Pit-Lane Time Loss (seconds)")
+    plt.ylabel("Net Position Delta (+ = Gained, - = Lost)")
+    plt.savefig(os.path.join(output_dir, "position_delta_scatter.png"), bbox_inches="tight")
+    plt.close()
+
+    print("Saved charts")
