@@ -36,7 +36,7 @@ def analyze_pit_stops(df: pd.DataFrame, baselines: pd.Series) -> pd.DataFrame:
         ]
 
         for lap_num, in_row in pit_in_laps.iterrows():
-            # Ensure the out-lap (lap_num + 1) and + 2 position laps exist
+            # Ensure the out-lap (lap_num + 1) and +/- 2 position laps exist
             if (lap_num + 1) not in driver_laps.index:
                 continue
             if (lap_num - 2) not in driver_laps.index or (lap_num + 2) not in driver_laps.index:
