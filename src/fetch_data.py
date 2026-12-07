@@ -2,7 +2,7 @@ import os
 import pandas as pd
 import fastf1
 
-#Creates a local cache and data folders (if they don't already exist)
+#Creates local cache and data folders (if they don't already exist)
 def setup_directories():
     os.makedirs("cache", exist_ok=True)
     os.makedirs("data", exist_ok=True)
